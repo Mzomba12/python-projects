@@ -1,11 +1,18 @@
-# Simple Python Project
+# Student Grade Management System
 
-A simple Python greeting program.
+A Python console application for managing student grades.
 
 ## Features
-- Uses functions
-- Accepts user input
-- Prints a greeting
+
+- Add students
+- View all students
+- Calculate the average mark
+- Display the highest scoring student
+
+## Technologies
+
+- Python 3
 
 ## Author
-Mzomba12
+
+Mayibongwe Innocent
